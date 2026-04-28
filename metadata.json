@@ -1,0 +1,15 @@
+﻿{
+    "function":  "short",
+    "command":  "short",
+    "source_profile":  "C:\\Users\\micha\\Documents\\WindowsPowerShell\\Microsoft.PowerShell_profile.ps1",
+    "source_start_line":  6863,
+    "source_end_line":  6976,
+    "source_line_count":  114,
+    "top_rank":  5,
+    "top_rank_line_count":  114,
+    "top_rank_start_line":  6863,
+    "top_rank_end_line":  6976,
+    "extracted_at":  "2026-04-28T03:12:27.9216357+03:00",
+    "repo":  "https://github.com/Michaelunkai/ps-profile-short",
+    "script":  "F:\\study\\Learning\\01\\01\\Shells\\powershell\\profile-functions\\shells\\powershell\\profile-helpers\\Short\\Invoke-short.ps1"
+}
